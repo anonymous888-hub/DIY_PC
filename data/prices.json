@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-03T13:39:51.945Z",
+  "updated_at": "2026-12-04T11:55:08.563Z",
   "count": 16,
   "data": [
     {
@@ -462,7 +462,7 @@
         "advice": {
           "price": null,
           "url": "https://www.advice.co.th/search?keyword=Lian%20Li%20Lancool%20216",
-          "note": "page.goto: Timeout 60000ms exceeded.\nCall log:\n  - navigating to \"https://www.advice.co.th/search?keyword=Lian%20Li%20Lancool%20216\", waiting until \"networkidle\"\n"
+          "note": "ไม่พบรุ่นที่ตรง (สแกน 0)"
         },
         "banana": {
           "price": null,

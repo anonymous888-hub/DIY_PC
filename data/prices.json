@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-05T04:38:06.029Z",
+  "updated_at": "2026-12-05T19:39:06.517Z",
   "count": 16,
   "data": [
     {
@@ -394,7 +394,7 @@
         "advice": {
           "price": null,
           "url": "https://www.advice.co.th/search?keyword=Corsair%20RM850e",
-          "note": "ไม่พบรุ่นที่ตรง (สแกน 0)"
+          "note": "page.goto: Timeout 60000ms exceeded.\nCall log:\n  - navigating to \"https://www.advice.co.th/search?keyword=Corsair%20RM850e\", waiting until \"networkidle\"\n"
         },
         "banana": {
           "price": null,

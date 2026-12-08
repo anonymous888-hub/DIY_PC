@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-07T04:36:09.584Z",
+  "updated_at": "2026-12-08T00:51:33.419Z",
   "count": 16,
   "data": [
     {
@@ -54,7 +54,7 @@
         "advice": {
           "price": null,
           "url": "https://www.advice.co.th/search?keyword=Ryzen%205%209600X",
-          "note": "page.goto: Timeout 60000ms exceeded.\nCall log:\n  - navigating to \"https://www.advice.co.th/search?keyword=Ryzen%205%209600X\", waiting until \"networkidle\"\n"
+          "note": "ไม่พบรุ่นที่ตรง (สแกน 0)"
         },
         "banana": {
           "price": null,

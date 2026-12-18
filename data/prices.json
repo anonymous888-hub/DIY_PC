@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-17T17:36:13.411Z",
+  "updated_at": "2026-12-18T02:27:54.008Z",
   "count": 16,
   "data": [
     {
@@ -535,7 +535,7 @@
         "banana": {
           "price": null,
           "url": "https://www.bnn.in.th/th/search?q=LG%2027GS75Q",
-          "note": "page.goto: Timeout 60000ms exceeded.\nCall log:\n  - navigating to \"https://www.bnn.in.th/th/search?q=LG%2027GS75Q\", waiting until \"networkidle\"\n"
+          "note": "ไม่พบรุ่นที่ตรง (สแกน 0)"
         },
         "ihavecpu": {
           "price": null,
